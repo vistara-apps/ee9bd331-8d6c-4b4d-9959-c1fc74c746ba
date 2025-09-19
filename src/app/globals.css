@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  --background: hsl(220, 15%, 10%);
+  --foreground: hsl(220, 10%, 95%);
+  --card: hsl(220, 15%, 15%);
+  --card-foreground: hsl(220, 10%, 95%);
+  --primary: hsl(200, 80%, 50%);
+  --primary-foreground: hsl(220, 10%, 95%);
+  --secondary: hsl(220, 15%, 20%);
+  --secondary-foreground: hsl(220, 10%, 95%);
+  --muted: hsl(220, 15%, 25%);
+  --muted-foreground: hsl(220, 10%, 75%);
+  --accent: hsl(220, 15%, 20%);
+  --accent-foreground: hsl(220, 10%, 95%);
+  --destructive: hsl(0, 70%, 50%);
+  --destructive-foreground: hsl(220, 10%, 95%);
+  --border: hsl(220, 15%, 25%);
+  --input: hsl(220, 15%, 20%);
+  --ring: hsl(200, 80%, 50%);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(220, 15%, 15%);
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(220, 15%, 25%);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(220, 15%, 30%);
+}
+
